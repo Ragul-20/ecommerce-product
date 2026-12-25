@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Fall Limited Edition Sneakers from Sneaker Company. Low-profile casual sneakers with a durable rubber outer sole — now 50% off at $125.00.">
+  <meta name="theme-color" content="#ff7e1b">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <title>Fall Limited Edition Sneakers | Sneaker Company</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-controls="mobileNav"
+          aria-expanded="false"
+        >
+          <img src="./images/icon-menu.svg" alt="" width="16" height="15">
+        </button>
+
+        <a href="#top" class="brand-logo" aria-label="Sneaker Company home">
+          <img src="./images/logo.svg" alt="sneakers" width="138" height="20">
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#collections" class="nav-link" data-nav-link>Collections</a></li>
+            <li><a href="#men" class="nav-link is-active" data-nav-link aria-current="page">Men</a></li>
+            <li><a href="#women" class="nav-link" data-nav-link>Women</a></li>
+            <li><a href="#about" class="nav-link" data-nav-link>About</a></li>
+            <li><a href="#contact" class="nav-link" data-nav-link>Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <div class="cart-anchor">
+          <button
+            type="button"
+            class="icon-btn cart-toggle"
+            id="cartToggle"
+            aria-label="Open shopping cart, 0 items"
+            aria-controls="cartDropdown"
+            aria-expanded="false"
+            aria-haspopup="true"
+          >
+            <svg width="22" height="20" viewBox="0 0 22 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20.925 3.641H3.863L3.61.816A.896.896 0 0 0 2.717 0H.897a.896.896 0 1 0 0 1.792h1l1.031 11.483c.073.828.52 1.726 1.291 2.336C2.83 17.385 4.099 20 6.359 20c1.875 0 3.197-1.87 2.554-3.642h4.905c-.642 1.77.677 3.642 2.555 3.642a2.72 2.72 0 0 0 2.717-2.717 2.72 2.72 0 0 0-2.717-2.717H6.365c-.681 0-1.274-.41-1.53-1.009l14.321-.842a.896.896 0 0 0 .817-.677l1.821-7.283a.897.897 0 0 0-.87-1.114ZM6.358 18.208a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm10.015 0a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm2.021-7.243-13.8.81-.57-6.341h15.753l-1.383 5.53Z" fill="currentColor" fill-rule="nonzero"/>
+            </svg>
+            <span class="cart-badge" id="cartBadge" hidden>0</span>
+          </button>
+
+          <!-- Cart Dropdown -->
+          <section
+            class="cart-dropdown"
+            id="cartDropdown"
+            aria-label="Shopping cart"
+            aria-hidden="true"
+            hidden
+          >
+            <div class="cart-dropdown__header">
+              <h2 class="cart-dropdown__title">Cart</h2>
+            </div>
+            <div class="cart-dropdown__body" id="cartBody">
+              <p class="cart-empty">Your cart is empty.</p>
+            </div>
+          </section>
+        </div>
+
+        <button
+          type="button"
+          class="avatar-btn"
+          id="avatarBtn"
+          aria-label="User profile"
+        >
+          <img src="./images/image-avatar.png" alt="User avatar" width="50" height="50">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" hidden>
+    <nav
+      class="mobile-nav"
+      id="mobileNav"
+      aria-label="Mobile navigation"
+      aria-hidden="true"
+    >
+      <button
+        type="button"
+        class="icon-btn mobile-nav__close"
+        id="mobileNavClose"
+        aria-label="Close navigation menu"
+      >
+        <svg width="14" height="15" viewBox="0 0 14 15" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="m11.596.782 2.122 2.122L9.12 7.499l4.597 4.597-2.122 2.122L7 9.62l-4.595 4.597-2.122-2.122L4.878 7.5.282 2.904 2.404.782l4.595 4.596L11.596.782Z" fill="currentColor" fill-rule="evenodd"/>
+        </svg>
+      </button>
+
+      <ul class="mobile-nav__list">
+        <li><a href="#collections" class="mobile-nav__link" data-nav-link>Collections</a></li>
+        <li><a href="#men" class="mobile-nav__link is-active" data-nav-link aria-current="page">Men</a></li>
+        <li><a href="#women" class="mobile-nav__link" data-nav-link>Women</a></li>
+        <li><a href="#about" class="mobile-nav__link" data-nav-link>About</a></li>
+        <li><a href="#contact" class="mobile-nav__link" data-nav-link>Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Main Product Section -->
+  <main id="main-content" class="product-page">
+    <article class="product-layout" aria-labelledby="product-title">
+      <!-- Product Gallery -->
+      <section class="gallery" aria-label="Product image gallery">
+        <div class="gallery__stage">
+          <button
+            type="button"
+            class="gallery__main-btn"
+            id="mainImageBtn"
+            aria-label="Open full-size image lightbox"
+          >
+            <img
+              id="mainProductImage"
+              class="gallery__main-img"
+              src="./images/image-product-1.jpg"
+              alt="Fall Limited Edition Sneakers standing on a beige surface against a burnt orange backdrop, with a second shoe inverted to show its ribbed white rubber sole."
+              width="1000"
+              height="1000"
+            >
+          </button>
+
+          <button
+            type="button"
+            class="carousel-btn carousel-btn--prev gallery__mobile-ctrl"
+            id="galleryPrevBtn"
+            aria-label="Previous product image"
+          >
+            <svg width="12" height="18" viewBox="0 0 12 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M11 1 3 9l8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="carousel-btn carousel-btn--next gallery__mobile-ctrl"
+            id="galleryNextBtn"
+            aria-label="Next product image"
+          >
+            <svg width="13" height="18" viewBox="0 0 13 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="m2 1 8 8-8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="gallery__thumbnails" role="group" aria-label="Product image thumbnails">
+          <button
+            type="button"
+            class="thumb-btn is-active"
+            data-thumb-index="0"
+            aria-label="View product image 1 of 4"
+            aria-current="true"
+          >
+            <img src="./images/image-product-1-thumbnail.jpg" alt="" width="176" height="176">
+          </button>
+          <button
+            type="button"
+            class="thumb-btn"
+            data-thumb-index="1"
+            aria-label="View product image 2 of 4"
+            aria-current="false"
+          >
+            <img src="./images/image-product-2-thumbnail.jpg" alt="" width="176" height="176">
+          </button>
+          <button
+            type="button"
+            class="thumb-btn"
+            data-thumb-index="2"
+            aria-label="View product image 3 of 4"
+            aria-current="false"
+          >
+            <img src="./images/image-product-3-thumbnail.jpg" alt="" width="176" height="176">
+          </button>
+          <button
+            type="button"
+            class="thumb-btn"
+            data-thumb-index="3"
+            aria-label="View product image 4 of 4"
+            aria-current="false"
+          >
+            <img src="./images/image-product-4-thumbnail.jpg" alt="" width="176" height="176">
+          </button>
+        </div>
+      </section>
+
+      <!-- Product Details -->
+      <section class="product-info">
+        <p class="product-info__eyebrow">Sneaker Company</p>
+        <h1 class="product-info__title" id="product-title">Fall Limited Edition Sneakers</h1>
+        <p class="product-info__description">
+          These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer.
+        </p>
+
+        <div class="price-block" aria-label="Pricing">
+          <div class="price-block__current-row">
+            <span class="price-block__current">$125.00</span>
+            <span class="price-block__discount" aria-label="50 percent off">50%</span>
+          </div>
+          <span class="price-block__original">
+            <span class="sr-only">Original price: </span>$250.00
+          </span>
+        </div>
+
+        <div class="purchase-controls">
+          <div class="quantity-selector" role="group" aria-label="Select quantity">
+            <button
+              type="button"
+              class="quantity-selector__btn"
+              id="qtyDecrease"
+              aria-label="Decrease quantity"
+              disabled
+            >
+              <svg width="12" height="4" viewBox="0 0 12 4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M11.357 3.332A.641.641 0 0 0 12 2.69V.643A.641.641 0 0 0 11.357 0H.643A.641.641 0 0 0 0 .643v2.046c0 .357.287.643.643.643h10.714Z" fill="currentColor" fill-rule="nonzero"/>
+              </svg>
+            </button>
+            <output class="quantity-selector__value" id="qtyValue" aria-live="polite" aria-label="Selected quantity">1</output>
+            <button
+              type="button"
+              class="quantity-selector__btn"
+              id="qtyIncrease"
+              aria-label="Increase quantity"
+            >
+              <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 7.023V4.977a.641.641 0 0 0-.643-.643h-3.69V.643A.641.641 0 0 0 7.022 0H4.977a.641.641 0 0 0-.643.643v3.69H.643A.641.641 0 0 0 0 4.978v2.046c0 .356.287.643.643.643h3.69v3.691c0 .356.288.643.644.643h2.046a.641.641 0 0 0 .643-.643v-3.69h3.691A.641.641 0 0 0 12 7.022Z" fill="currentColor" fill-rule="nonzero"/>
+              </svg>
+            </button>
+          </div>
+
+          <button type="button" class="btn-primary add-to-cart-btn" id="addToCartBtn">
+            <svg width="18" height="16" viewBox="0 0 22 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20.925 3.641H3.863L3.61.816A.896.896 0 0 0 2.717 0H.897a.896.896 0 1 0 0 1.792h1l1.031 11.483c.073.828.52 1.726 1.291 2.336C2.83 17.385 4.099 20 6.359 20c1.875 0 3.197-1.87 2.554-3.642h4.905c-.642 1.77.677 3.642 2.555 3.642a2.72 2.72 0 0 0 2.717-2.717 2.72 2.72 0 0 0-2.717-2.717H6.365c-.681 0-1.274-.41-1.53-1.009l14.321-.842a.896.896 0 0 0 .817-.677l1.821-7.283a.897.897 0 0 0-.87-1.114ZM6.358 18.208a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm10.015 0a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm2.021-7.243-13.8.81-.57-6.341h15.753l-1.383 5.53Z" fill="currentColor" fill-rule="nonzero"/>
+            </svg>
+            <span>Add to cart</span>
+          </button>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- Desktop Lightbox Gallery -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Product image lightbox gallery"
+    hidden
+  >
+    <div class="lightbox__content">
+      <button
+        type="button"
+        class="lightbox__close"
+        id="lightboxClose"
+        aria-label="Close lightbox"
+      >
+        <svg width="20" height="20" viewBox="0 0 14 15" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="m11.596.782 2.122 2.122L9.12 7.499l4.597 4.597-2.122 2.122L7 9.62l-4.595 4.597-2.122-2.122L4.878 7.5.282 2.904 2.404.782l4.595 4.596L11.596.782Z" fill="currentColor" fill-rule="evenodd"/>
+        </svg>
+      </button>
+
+      <div class="lightbox__stage">
+        <img
+          id="lightboxImage"
+          class="lightbox__img"
+          src="./images/image-product-1.jpg"
+          alt="Fall Limited Edition Sneakers standing on a beige surface against a burnt orange backdrop, with a second shoe inverted to show its ribbed white rubber sole."
+          width="1000"
+          height="1000"
+        >
+
+        <button
+          type="button"
+          class="carousel-btn carousel-btn--prev lightbox__btn-prev"
+          id="lightboxPrev"
+          aria-label="Previous image"
+        >
+          <svg width="12" height="18" viewBox="0 0 12 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M11 1 3 9l8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="carousel-btn carousel-btn--next lightbox__btn-next"
+          id="lightboxNext"
+          aria-label="Next image"
+        >
+          <svg width="13" height="18" viewBox="0 0 13 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="m2 1 8 8-8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox__thumbnails" role="group" aria-label="Lightbox product thumbnails">
+        <button
+          type="button"
+          class="thumb-btn thumb-btn--lightbox is-active"
+          data-lightbox-thumb="0"
+          aria-label="View product image 1 of 4 in lightbox"
+          aria-current="true"
+        >
+          <img src="./images/image-product-1-thumbnail.jpg" alt="" width="176" height="176">
+        </button>
+        <button
+          type="button"
+          class="thumb-btn thumb-btn--lightbox"
+          data-lightbox-thumb="1"
+          aria-label="View product image 2 of 4 in lightbox"
+          aria-current="false"
+        >
+          <img src="./images/image-product-2-thumbnail.jpg" alt="" width="176" height="176">
+        </button>
+        <button
+          type="button"
+          class="thumb-btn thumb-btn--lightbox"
+          data-lightbox-thumb="2"
+          aria-label="View product image 3 of 4 in lightbox"
+          aria-current="false"
+        >
+          <img src="./images/image-product-3-thumbnail.jpg" alt="" width="176" height="176">
+        </button>
+        <button
+          type="button"
+          class="thumb-btn thumb-btn--lightbox"
+          data-lightbox-thumb="3"
+          aria-label="View product image 4 of 4 in lightbox"
+          aria-current="false"
+        >
+          <img src="./images/image-product-4-thumbnail.jpg" alt="" width="176" height="176">
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Checkout Confirmation Modal -->
+  <div
+    class="modal-overlay"
+    id="checkoutModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="checkoutTitle"
+    hidden
+  >
+    <div class="modal-card">
+      <div class="modal-card__icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <h2 class="modal-card__title" id="checkoutTitle">Order Confirmed (Demo)</h2>
+      <p class="modal-card__text" id="checkoutSummary"></p>
+      <p class="modal-card__note">This is a frontend-only checkout preview. No payment was collected.</p>
+      <button type="button" class="btn-primary modal-card__btn" id="checkoutCloseBtn">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- Live Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">Frontend Mentor</a>.
+    Coded by <a href="#top">Sneaker Company Portfolio</a>.
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
